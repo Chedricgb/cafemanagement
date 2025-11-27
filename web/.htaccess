@@ -1,0 +1,9 @@
+# Route favicon.ico requests to the dynamic favicon generator when web/ is the document root
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # If browser requests /favicon.ico, serve favicon.php in the same directory
+    RewriteRule ^favicon\.ico$ /favicon.php [L]
+</IfModule>
+
+# Ensure .ico MIME type
+AddType image/x-icon .ico

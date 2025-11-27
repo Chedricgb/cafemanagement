@@ -1,0 +1,42 @@
+{
+    "order_number": "DEL-211125-09",
+    "timestamp": "2025-11-21T10:58:02.145Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "120.00",
+    "delivery_fee": "35.00",
+    "total": "155.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 13,
+            "name": "Charcoal Lemonade",
+            "qty": 1,
+            "size": "L",
+            "temp": null,
+            "flavor": null,
+            "addons": [
+                "Pearls",
+                "Nata"
+            ],
+            "unit_price": 120,
+            "price": 120
+        }
+    ],
+    "customer": {
+        "fullname": "Ariane Kaye Dalida Vecinal",
+        "email": "arianekayevecinal20@gmail.com",
+        "contact": "09755632911",
+        "address": "Sitio Putic, San Jose, Tuy, Batangas",
+        "notes": "Less ice",
+        "payment": "gcash"
+    },
+    "estimated_delivery_time": "2 hours",
+    "rider": {
+        "name": "Niezl Anchorez",
+        "contact": "09123456789"
+    },
+    "staff_id": 14,
+    "staff_name": "Mi Amore Staff CB",
+    "nafile": true
+}

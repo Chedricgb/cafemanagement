@@ -1,0 +1,25 @@
+{
+    "order_number": "KIO-211125-01",
+    "timestamp": "2025-11-21T10:56:48.678Z",
+    "mode": "walkin:takeout",
+    "payment": "cash",
+    "subtotal": "240.00",
+    "delivery_fee": "0.00",
+    "total": "240.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 37,
+            "name": "Dulce de Leche",
+            "qty": 1,
+            "size": "R",
+            "temp": "Hot",
+            "flavor": null,
+            "addons": [
+                "Extra Espresso Shot"
+            ],
+            "unit_price": 240,
+            "price": 240
+        }
+    ]
+}

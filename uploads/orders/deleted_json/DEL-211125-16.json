@@ -1,0 +1,41 @@
+{
+    "order_number": "DEL-211125-16",
+    "timestamp": "2025-11-21T11:20:19.867Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "420.00",
+    "delivery_fee": "35.00",
+    "total": "455.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 10,
+            "name": "Platter # 3",
+            "qty": 2,
+            "size": "R",
+            "temp": null,
+            "flavor": "PLAIN",
+            "addons": [],
+            "unit_price": 210,
+            "price": 420
+        }
+    ],
+    "customer": {
+        "fullname": "Ariane Kaye Dalida Vecinal",
+        "email": "arianekayevecinal20@gmail.com",
+        "contact": "09755632911",
+        "address": "Sitio Putic, San Jose, Tuy, Batangas",
+        "notes": "",
+        "payment": "gcash"
+    },
+    "estimated_delivery_time": "1 minute",
+    "rider": {
+        "name": "Shai Condicion",
+        "contact": "09987654321"
+    },
+    "staff_id": 14,
+    "staff_name": "Mi Amore Staff CB",
+    "nafile": true,
+    "customer_rating": 5,
+    "customer_review": "napakalupet naman"
+}

@@ -1,0 +1,10 @@
+# Route favicon.ico requests to the dynamic PHP favicon generator
+# This helps when the server returns 404 for /favicon.ico
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^favicon\.ico$ /web/favicon.php [L]
+</IfModule>
+
+# Ensure .ico is served with correct mime type when a static file is present
+AddType image/x-icon .ico

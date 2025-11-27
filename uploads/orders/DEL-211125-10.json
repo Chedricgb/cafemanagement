@@ -1,0 +1,31 @@
+{
+    "order_number": "DEL-211125-10",
+    "timestamp": "2025-11-21T11:05:39.380Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "130.00",
+    "delivery_fee": "25.00",
+    "total": "155.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 54,
+            "name": "Frenchfry",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 130,
+            "price": 130
+        }
+    ],
+    "customer": {
+        "fullname": "Noreen Grace Gonzales",
+        "email": "gonzalesnoreen@gmail.con",
+        "contact": "09277758340",
+        "address": "Lumbangan, Tuy, Batangas",
+        "notes": "",
+        "payment": "cash_on_delivery"
+    }
+}

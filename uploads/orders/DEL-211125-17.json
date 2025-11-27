@@ -1,0 +1,36 @@
+{
+    "order_number": "DEL-211125-17",
+    "timestamp": "2025-11-21T11:32:11.560Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "450.00",
+    "delivery_fee": "0.00",
+    "total": "450.00",
+    "status": "out_for_delivery",
+    "cart": [
+        {
+            "id": 61,
+            "name": "Oreo Croffle",
+            "qty": 3,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 150,
+            "price": 450
+        }
+    ],
+    "customer": {
+        "fullname": "KURIKONG A. TUMBONG",
+        "email": "Kurikong123@gmail.com",
+        "contact": "09971677617",
+        "address": "Bucana Nasugbu Batangas",
+        "notes": "",
+        "payment": "gcash"
+    },
+    "estimated_delivery_time": "1minute",
+    "rider": {
+        "name": "Niezl Anchorez",
+        "contact": "09123456789"
+    }
+}

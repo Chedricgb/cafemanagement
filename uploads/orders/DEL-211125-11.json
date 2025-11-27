@@ -1,0 +1,31 @@
+{
+    "order_number": "DEL-211125-11",
+    "timestamp": "2025-11-21T11:07:09.979Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "70.00",
+    "delivery_fee": "25.00",
+    "total": "95.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 1,
+            "name": "Classic Iced Coffee",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 70,
+            "price": 70
+        }
+    ],
+    "customer": {
+        "fullname": "Noreen Grace Gonzales",
+        "email": "gonzalesnoreen@gmail.con",
+        "contact": "09277758340",
+        "address": "Lumbangan, Tuy, Batangas",
+        "notes": "",
+        "payment": "gcash"
+    }
+}

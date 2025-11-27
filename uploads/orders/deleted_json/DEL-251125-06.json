@@ -1,0 +1,41 @@
+{
+    "order_number": "DEL-251125-06",
+    "timestamp": "2025-11-25T14:23:21.543Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "120.00",
+    "delivery_fee": "35.00",
+    "total": "155.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 42,
+            "name": "Cheese Quesadillas",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 120,
+            "price": 120
+        }
+    ],
+    "customer": {
+        "fullname": "Ariane Kaye Dalida Vecinal",
+        "email": "arianekayevecinal20@gmail.com",
+        "contact": "09755632911",
+        "address": "Sitio Putic, San Jose, Tuy, Batangas",
+        "notes": "",
+        "payment": "gcash"
+    },
+    "estimated_delivery_time": "20 minutes",
+    "rider": {
+        "name": "Shai Condicion",
+        "contact": "09987654321"
+    },
+    "staff_id": 12,
+    "staff_name": "Mi Amore Staff AKV",
+    "nafile": true,
+    "customer_rating": 5,
+    "customer_review": "wow"
+}

@@ -1,0 +1,39 @@
+{
+    "order_number": "DEL-251125-03",
+    "timestamp": "2025-11-25T04:45:16.556Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "80.00",
+    "delivery_fee": "35.00",
+    "total": "115.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 3,
+            "name": "Caramel Iced Coffee",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 80,
+            "price": 80
+        }
+    ],
+    "customer": {
+        "fullname": "Chedric Bascoguin",
+        "email": "bascoguinchedric20@gmail.com",
+        "contact": "09095417674",
+        "address": "Dao, Tuy, Batangas",
+        "notes": "",
+        "payment": "cash_on_delivery"
+    },
+    "estimated_delivery_time": "8 minutes",
+    "rider": {
+        "name": "Niezl Anchorez",
+        "contact": "09123456789"
+    },
+    "staff_id": 14,
+    "staff_name": "Mi Amore Staff CB",
+    "nafile": true
+}

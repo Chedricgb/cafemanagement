@@ -1,0 +1,41 @@
+{
+    "order_number": "DEL-211125-04",
+    "timestamp": "2025-11-21T08:25:07.778Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "650.00",
+    "delivery_fee": "35.00",
+    "total": "685.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 54,
+            "name": "Frenchfry",
+            "qty": 5,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 130,
+            "price": 650
+        }
+    ],
+    "customer": {
+        "fullname": "Chedric Bascoguin",
+        "email": "chedricbascoguin27@gmail.com",
+        "contact": "09095417674",
+        "address": "Bolboc, Tuy, Batangas",
+        "notes": "",
+        "payment": "gcash"
+    },
+    "estimated_delivery_time": "20 minutes",
+    "rider": {
+        "name": "Niezl Anchorez",
+        "contact": "09123456789"
+    },
+    "staff_id": 13,
+    "staff_name": "Mi Amore Staff NGG",
+    "nafile": true,
+    "customer_rating": 1,
+    "customer_review": "panget"
+}

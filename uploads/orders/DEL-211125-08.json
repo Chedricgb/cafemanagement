@@ -1,0 +1,53 @@
+{
+    "order_number": "DEL-211125-08",
+    "timestamp": "2025-11-21T10:56:40.171Z",
+    "mode": "delivery",
+    "payment": "gcash",
+    "subtotal": "865.00",
+    "delivery_fee": "35.00",
+    "total": "900.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 48,
+            "name": "Specialty Matcha",
+            "qty": 1,
+            "size": "R",
+            "temp": "Hot",
+            "flavor": null,
+            "addons": [],
+            "unit_price": 250,
+            "price": 250
+        },
+        {
+            "id": 9,
+            "name": "Platter # 2",
+            "qty": 3,
+            "size": "R",
+            "temp": null,
+            "flavor": "BBQ",
+            "addons": [],
+            "unit_price": 160,
+            "price": 480
+        },
+        {
+            "id": 51,
+            "name": "Chicken Nuggets",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 135,
+            "price": 135
+        }
+    ],
+    "customer": {
+        "fullname": "Chedric Bascoguin",
+        "email": "chedricbascoguin27@gmail.com",
+        "contact": "09095417674",
+        "address": "Bolboc, Tuy, Batangas",
+        "notes": "",
+        "payment": "gcash"
+    }
+}

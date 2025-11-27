@@ -1,0 +1,52 @@
+{
+    "order_number": "DEL-211125-02",
+    "timestamp": "2025-11-21T07:46:55.209Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "520.00",
+    "delivery_fee": "35.00",
+    "total": "555.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 48,
+            "name": "Specialty Matcha",
+            "qty": 1,
+            "size": "R",
+            "temp": "Iced",
+            "flavor": null,
+            "addons": [
+                "Extra Espresso Shot"
+            ],
+            "unit_price": 310,
+            "price": 310
+        },
+        {
+            "id": 10,
+            "name": "Platter # 3",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": "SOUR & CREAM",
+            "addons": [],
+            "unit_price": 210,
+            "price": 210
+        }
+    ],
+    "customer": {
+        "fullname": "Ryan Joseph Pascua Acbang",
+        "email": "rj@gmail.com",
+        "contact": "09162874192",
+        "address": "Bolboc, Tuy, Batangas",
+        "notes": "less ice",
+        "payment": "cash_on_delivery"
+    },
+    "estimated_delivery_time": "30 minutes",
+    "rider": {
+        "name": "Niezl Anchorez",
+        "contact": "09123456789"
+    },
+    "staff_id": 12,
+    "staff_name": "Mi Amore Staff AKV",
+    "nafile": true
+}

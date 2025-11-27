@@ -1,0 +1,55 @@
+{
+    "order_number": "DEL-211125-05",
+    "timestamp": "2025-11-21T10:44:29.692Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "270.00",
+    "delivery_fee": "25.00",
+    "total": "295.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 3,
+            "name": "Caramel Iced Coffee",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [
+                "Nata"
+            ],
+            "unit_price": 100,
+            "price": 100
+        },
+        {
+            "id": 59,
+            "name": "Croffle With Syrup",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 110,
+            "price": 110
+        },
+        {
+            "id": 11,
+            "name": "Classic Lemonade",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 60,
+            "price": 60
+        }
+    ],
+    "customer": {
+        "fullname": "Noreen Grace Gonzales",
+        "email": "gonzalesnoreen@gmail.con",
+        "contact": "09277758340",
+        "address": "Lumbangan, Tuy, Batangas",
+        "notes": "Pls faster",
+        "payment": "cash_on_delivery"
+    }
+}

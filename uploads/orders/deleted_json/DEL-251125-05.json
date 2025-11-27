@@ -1,0 +1,41 @@
+{
+    "order_number": "DEL-251125-05",
+    "timestamp": "2025-11-25T04:55:03.900Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "90.00",
+    "delivery_fee": "35.00",
+    "total": "125.00",
+    "status": "delivered",
+    "cart": [
+        {
+            "id": 21,
+            "name": "Classic Bubble",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 90,
+            "price": 90
+        }
+    ],
+    "customer": {
+        "fullname": "Chedric Bascoguin",
+        "email": "bascoguinchedric20@gmail.com",
+        "contact": "09095417674",
+        "address": "Dao, Tuy, Batangas",
+        "notes": "",
+        "payment": "cash_on_delivery"
+    },
+    "estimated_delivery_time": "5 minutes",
+    "rider": {
+        "name": "Shai Condicion",
+        "contact": "09987654321"
+    },
+    "staff_id": 14,
+    "staff_name": "Mi Amore Staff CB",
+    "nafile": true,
+    "customer_rating": 5,
+    "customer_review": "bughhs"
+}

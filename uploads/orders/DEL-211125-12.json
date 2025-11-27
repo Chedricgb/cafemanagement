@@ -1,0 +1,37 @@
+{
+    "order_number": "DEL-211125-12",
+    "timestamp": "2025-11-21T11:10:34.917Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "100.00",
+    "delivery_fee": "25.00",
+    "total": "125.00",
+    "status": "processing",
+    "cart": [
+        {
+            "id": 58,
+            "name": "Plain Croffle",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 100,
+            "price": 100
+        }
+    ],
+    "customer": {
+        "fullname": "Noreen Grace Gonzales",
+        "email": "gonzalesnoreen@gmail.con",
+        "contact": "09277758340",
+        "address": "Lumbangan, Tuy, Batangas",
+        "notes": "",
+        "payment": "cash_on_delivery"
+    },
+    "estimated_delivery_time": "10 minutes",
+    "stock_deduction": {
+        "ok": true,
+        "problems": [],
+        "timestamp": "2025-11-26 17:06:54"
+    }
+}

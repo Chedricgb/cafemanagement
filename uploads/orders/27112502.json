@@ -1,0 +1,23 @@
+{
+    "order_number": "KIO-271125-02",
+    "timestamp": "2025-11-27T07:17:23.279Z",
+    "mode": "walkin:dinein",
+    "payment": "cash",
+    "subtotal": "150.00",
+    "delivery_fee": "0.00",
+    "total": "150.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 62,
+            "name": "Matcha Croffle",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": null,
+            "addons": [],
+            "unit_price": 150,
+            "price": 150
+        }
+    ]
+}

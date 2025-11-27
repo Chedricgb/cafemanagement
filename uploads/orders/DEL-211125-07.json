@@ -1,0 +1,42 @@
+{
+    "order_number": "DEL-211125-07",
+    "timestamp": "2025-11-21T10:53:35.146Z",
+    "mode": "delivery",
+    "payment": "cash_on_delivery",
+    "subtotal": "390.00",
+    "delivery_fee": "35.00",
+    "total": "425.00",
+    "status": "pending",
+    "cart": [
+        {
+            "id": 10,
+            "name": "Platter # 3",
+            "qty": 1,
+            "size": "R",
+            "temp": null,
+            "flavor": "PLAIN",
+            "addons": [],
+            "unit_price": 210,
+            "price": 210
+        },
+        {
+            "id": 40,
+            "name": "Matcha Ichigo",
+            "qty": 1,
+            "size": "R",
+            "temp": "Iced",
+            "flavor": null,
+            "addons": [],
+            "unit_price": 180,
+            "price": 180
+        }
+    ],
+    "customer": {
+        "fullname": "Chedric Bascoguin",
+        "email": "chedricbascoguin27@gmail.com",
+        "contact": "09095417674",
+        "address": "Bolboc, Tuy, Batangas",
+        "notes": "",
+        "payment": "cash_on_delivery"
+    }
+}
